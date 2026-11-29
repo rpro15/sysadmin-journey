@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+
+# Секреты и ключи
+.env
+.env.*
+*.pem
+*.key
+*.crt
+id_rsa*
+id_ed25519*
+secrets/
+.aws/
+.ssh/
+
+# Логи и временные
+*.log
+*.tmp
+*.swp
+
+# Образы ВМ и большие файлы
+*.img
+*.qcow2
+*.vmdk
+*.iso
+
+# Python (День 8+)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node (День 18+)
+node_modules/
+
+# IDE
+.vscode/
+.idea/
